@@ -17,8 +17,8 @@ export default function SiteNav() {
 
   return (
     <aside className="shell-sidebar">
-      <Link href="/" className="shell-logo" aria-label="Brian Landauer home">
-        <span aria-hidden="true">BL</span>
+      <Link href="/" className="shell-logo" aria-label="fifthdegree home">
+        <span aria-hidden="true">5</span>
       </Link>
       <nav className="shell-nav" aria-label="Primary">
         <ul>

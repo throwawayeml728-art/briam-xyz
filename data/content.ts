@@ -22,7 +22,7 @@ export type Photo = {
 
 // ─── SITE CONFIG ─────────────────────────────────────────────────────
 export const siteConfig = {
-  name: 'Brian Landauer',
+  name: 'fifthdegree',
   tagline: 'Builder, photographer, curious person.',
   location: 'New York City',
   domain: 'fifthdegree.xyz',

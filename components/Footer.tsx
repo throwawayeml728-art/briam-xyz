@@ -11,7 +11,7 @@ const links = [
 export default function Footer() {
   return (
     <footer className="shell-footer">
-      <p>© {new Date().getFullYear()} Brian Landauer</p>
+      <p>© {new Date().getFullYear()} fifthdegree</p>
       <nav aria-label="Social links">
         <ul className="shell-footer-links">
           {links.map(([label, href, external]) => (

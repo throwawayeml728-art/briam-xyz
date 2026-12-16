@@ -12,7 +12,7 @@ const display = Alfa_Slab_One({ subsets: ['latin'], weight: '400', display: 'swa
 const sans = Inter_Tight({ subsets: ['latin'], weight: ['400', '500', '600'], display: 'swap', variable: '--font-sans' })
 const condensed = Instrument_Serif({ subsets: ['latin'], weight: '400', display: 'swap', variable: '--font-condensed' })
 
-const description = 'Brian Landauer, based in New York City.'
+const description = 'Based in New York City.'
 
 export const viewport: Viewport = {
   width: 'device-width',
@@ -23,17 +23,17 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://fifthdegree.xyz'),
-  title: { default: 'Brian Landauer', template: '%s · Brian Landauer' },
+  title: { default: 'fifthdegree', template: '%s · fifthdegree' },
   description,
   openGraph: {
-    title: 'Brian Landauer',
+    title: 'fifthdegree',
     description,
     url: 'https://fifthdegree.xyz',
-    siteName: 'Brian Landauer',
+    siteName: 'fifthdegree',
     type: 'website',
-    images: [{ url: '/og.jpg', width: 1200, height: 630, alt: 'Brian Landauer, based in New York City.' }],
+    images: [{ url: '/og.jpg', width: 1200, height: 630, alt: 'fifthdegree.xyz — based in New York City.' }],
   },
-  twitter: { card: 'summary_large_image', title: 'Brian Landauer', description, images: ['/og.jpg'] },
+  twitter: { card: 'summary_large_image', title: 'fifthdegree', description, images: ['/og.jpg'] },
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

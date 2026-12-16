@@ -6,8 +6,8 @@ export const viewport: Viewport = {
 }
 
 export const metadata: Metadata = {
-  title: { absolute: 'Brian Landauer' },
-  description: 'Brian Landauer, based in New York City.',
+  title: { absolute: 'fifthdegree' },
+  description: 'Based in New York City.',
 }
 
 export default function Home() {

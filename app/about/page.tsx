@@ -14,7 +14,7 @@ export default function AboutPage() {
         <h1 id="about-title">About</h1>
         <div className="shell-copy">
           <p>
-            I&apos;m Brian Landauer, based in New York City. I take photographs, build things, and keep a running list of what I&apos;m reading.
+            Based in New York City. I take photographs, build things, and keep a running list of what I&apos;m reading.
           </p>
           <p>
             You can find me on{' '}

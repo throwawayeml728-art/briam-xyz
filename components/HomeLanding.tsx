@@ -8,11 +8,7 @@ export default function HomeLanding() {
   return (
     <SiteShell number="01">
       <section className="shell-hero" aria-labelledby="home-title">
-        <h1 id="home-title">
-          Brian Landauer,
-          <br />
-          based in New York City.
-        </h1>
+        <h1 id="home-title">Based in New York City.</h1>
         <div className="shell-copy">
           <p>I take photographs, build things, and keep a running list of what I&apos;m reading.</p>
           <p>

@@ -31,7 +31,7 @@ export default async function BooksPage() {
 
   return (
     <SiteShell number="01" footer={false} contentClassName="shell-content--shelf">
-      <h1 className="sr-only">On the Shelf: books Brian is reading now and old favorites</h1>
+      <h1 className="sr-only">On the Shelf: books I&apos;m reading now and old favorites</h1>
       <VhsShelf books={books} />
     </SiteShell>
   )
