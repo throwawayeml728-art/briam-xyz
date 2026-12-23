@@ -1,0 +1,96 @@
+.unlock {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 20px;
+  background: #f6f5f3;
+  color: #111;
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+.unlock-card {
+  width: 100%;
+  max-width: 360px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.unlock-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: #111;
+  color: #f6f5f3;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  margin-bottom: 28px;
+}
+
+.unlock-title {
+  margin: 0 0 10px;
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  font-size: 32px;
+  font-weight: 500;
+  letter-spacing: -0.035em;
+  line-height: 1.12;
+  color: #111;
+}
+
+.unlock-sub {
+  margin: 0 0 28px;
+  font-family: var(--font-serif), 'Libre Baskerville', Georgia, serif;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #5c574f;
+}
+
+.unlock-form {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.unlock-input {
+  flex: 1 1 180px;
+  min-width: 0;
+  height: 40px;
+  padding: 0 12px;
+  border: 1px solid #111;
+  border-radius: 0;
+  background: transparent;
+  color: #111;
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  font-size: 15px;
+  outline: none;
+}
+
+.unlock-input:focus-visible {
+  outline: 2px solid #2b2bff;
+  outline-offset: 2px;
+}
+
+.unlock-btn {
+  cursor: pointer;
+}
+
+.unlock-btn:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.unlock-error {
+  flex: 1 0 100%;
+  margin: 4px 0 0;
+  min-height: 1.4em;
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  font-size: 13.5px;
+  color: #9a3f1f;
+}
