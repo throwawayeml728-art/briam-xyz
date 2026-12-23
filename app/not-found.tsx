@@ -3,7 +3,7 @@ import SiteShell from '@/components/SiteShell'
 
 export default function NotFound() {
   return (
-    <SiteShell number="404">
+    <SiteShell number="404" footer={false}>
       <section className="shell-hero" aria-labelledby="not-found-title">
         <h1 id="not-found-title">Page not found</h1>
         <div className="shell-copy">
